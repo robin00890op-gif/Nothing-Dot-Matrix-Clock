@@ -1,0 +1,9 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+ android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical"
+ android:padding="14dp" android:background="@drawable/widget_panel">
+ <TextView android:id="@+id/month" android:layout_width="match_parent" android:layout_height="wrap_content"
+  android:text="DECEMBER" android:textColor="#FFFFFF" android:textSize="18sp" android:letterSpacing="0.12"/>
+ <TextView android:id="@+id/grid" android:layout_width="match_parent" android:layout_height="match_parent"
+  android:gravity="center_vertical" android:text="M  T  W  T  F  S  S&#10; 1  2  3  4  5  6  7&#10; 8  9 10 11 12 13 14"
+  android:textColor="#C8C8CC" android:textSize="13sp" android:fontFamily="monospace" android:lineSpacingExtra="7dp"/>
+</LinearLayout>

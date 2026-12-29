@@ -1,0 +1,8 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+ android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical"
+ android:gravity="center" android:padding="12dp" android:background="@drawable/widget_panel">
+ <TextView android:id="@+id/percent" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  android:text="--%" android:textColor="#FFFFFF" android:textSize="34sp" android:fontFamily="sans-serif-condensed"/>
+ <TextView android:id="@+id/status" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  android:text="BATTERY" android:textColor="#E51B2B" android:textSize="11sp" android:letterSpacing="0.14"/>
+</LinearLayout>

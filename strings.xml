@@ -1,0 +1,6 @@
+<resources>
+<string name="app_name">BLINK Premium Widgets</string>
+<string name="clock_desc">BLINK red and white dot-inspired clock</string>
+<string name="calendar_desc">BLINK minimalist monthly calendar</string>
+<string name="battery_desc">BLINK battery percentage widget</string>
+</resources>

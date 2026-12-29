@@ -1,0 +1,10 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+ android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical"
+ android:padding="18dp" android:background="@drawable/widget_panel">
+ <TextView android:id="@+id/time" android:layout_width="match_parent" android:layout_height="wrap_content"
+  android:text="12:45" android:textColor="#F5F5F5" android:textSize="48sp" android:fontFamily="sans-serif-condensed" android:letterSpacing="0.06"/>
+ <TextView android:id="@+id/date" android:layout_width="match_parent" android:layout_height="wrap_content"
+  android:text="MON, 29 DEC" android:textColor="#E51B2B" android:textSize="14sp" android:letterSpacing="0.12"/>
+ <TextView android:id="@+id/tag" android:layout_width="match_parent" android:layout_height="wrap_content"
+  android:text="BLINK  /  PREMIUM" android:textColor="#8B8B90" android:textSize="10sp" android:paddingTop="8dp" android:letterSpacing="0.18"/>
+</LinearLayout>
